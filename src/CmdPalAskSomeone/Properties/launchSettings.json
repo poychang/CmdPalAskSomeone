@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "CmdPalAskSomeone (Package)": {
+      "commandName": "MsixPackage",
+      "doNotLaunchApp": true
+    },
+    "CmdPalAskSomeone (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
